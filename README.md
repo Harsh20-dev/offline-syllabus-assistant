@@ -19,10 +19,9 @@ in the `manual` column where the automatic grade is wrong. Run `python evaluate.
 ## Design
 PDF text per page -> 900-character chunks (150 overlap) -> top 4 passages -> model answers and cites one.
 Before: BM25 keyword search. After: BM25 + local embeddings, merged by reciprocal rank fusion. Nothing else changes.
-The page number is the PDF page, which matches the "Page N of 87" header.
-
+The page number is the PDF file page (printed header + 1).
 ## Limits
-- No results ship with this package: they must come from your laptop.
+- Results in report.md were measured on an 8 GB RAM Windows laptop.
 - Tested here only with a stand-in model and dummy PDF, to check that the code runs.
 - A cited page shows where the model looked, not proof that the answer is right.
 - Scanned pages and complex tables may extract badly.
