@@ -1,0 +1,362 @@
+[
+ {
+  "id": 1,
+  "type": "easy",
+  "question": "How many credits does the Deep Learning course carry?",
+  "keywords": [
+   [
+    "3",
+    "three"
+   ]
+  ],
+  "pages": [
+   5,
+   8
+  ],
+  "expected": "3"
+ },
+ {
+  "id": 2,
+  "type": "easy",
+  "question": "Which professor teaches the NPTEL Deep Learning course listed for Deep Learning?",
+  "keywords": [
+   [
+    "iyengar"
+   ]
+  ],
+  "pages": [
+   9
+  ],
+  "expected": "Prof. Sudarshan Iyengar"
+ },
+ {
+  "id": 3,
+  "type": "easy",
+  "question": "What is the title of Module II in Cloud Computing?",
+  "keywords": [
+   [
+    "virtualization",
+    "virtualisation"
+   ]
+  ],
+  "pages": [
+   10
+  ],
+  "expected": "Virtualization"
+ },
+ {
+  "id": 4,
+  "type": "easy",
+  "question": "What prior knowledge is required for Theory of Computation?",
+  "keywords": [
+   [
+    "discrete"
+   ],
+   [
+    "data structure"
+   ]
+  ],
+  "pages": [
+   40
+  ],
+  "expected": "Discrete Mathematics and Data Structures"
+ },
+ {
+  "id": 5,
+  "type": "easy",
+  "question": "What is the course code of Natural Language Processing?",
+  "keywords": [
+   [
+    "2646pc11"
+   ]
+  ],
+  "pages": [
+   6,
+   38
+  ],
+  "expected": "2646PC11"
+ },
+ {
+  "id": 6,
+  "type": "easy",
+  "question": "How many marks is the End-Semester Examination for Big Data Analytics?",
+  "keywords": [
+   [
+    "60"
+   ]
+  ],
+  "pages": [
+   5,
+   12
+  ],
+  "expected": "60"
+ },
+ {
+  "id": 7,
+  "type": "easy",
+  "question": "How many experiments must students perform in the Foundations of Web Development Lab?",
+  "keywords": [
+   [
+    "8",
+    "eight"
+   ]
+  ],
+  "pages": [
+   30,
+   31
+  ],
+  "expected": "Any 8"
+ },
+ {
+  "id": 8,
+  "type": "easy",
+  "question": "Which continuous integration tool is installed and configured in Practical DevOps?",
+  "keywords": [
+   [
+    "jenkins"
+   ]
+  ],
+  "pages": [
+   16
+  ],
+  "expected": "Jenkins"
+ },
+ {
+  "id": 9,
+  "type": "easy",
+  "question": "How many hours is Module I of Soft Computing?",
+  "keywords": [
+   [
+    "12",
+    "twelve"
+   ]
+  ],
+  "pages": [
+   44
+  ],
+  "expected": "12"
+ },
+ {
+  "id": 10,
+  "type": "easy",
+  "question": "How many total credits are there in Semester V?",
+  "keywords": [
+   [
+    "20",
+    "twenty"
+   ]
+  ],
+  "pages": [
+   5
+  ],
+  "expected": "20"
+ },
+ {
+  "id": 11,
+  "type": "hard",
+  "question": "Which two empirical laws of language are covered in the NLP course?",
+  "keywords": [
+   [
+    "zipf"
+   ],
+   [
+    "heap"
+   ]
+  ],
+  "pages": [
+   38
+  ],
+  "expected": "Zipf's Law and Heap's Law"
+ },
+ {
+  "id": 12,
+  "type": "hard",
+  "question": "Which virtualization technology is given as the example of paravirtualization?",
+  "keywords": [
+   [
+    "xen"
+   ]
+  ],
+  "pages": [
+   10
+  ],
+  "expected": "Xen"
+ },
+ {
+  "id": 13,
+  "type": "hard",
+  "question": "Which two tools are used to build dashboards in Laboratory Practice-2?",
+  "keywords": [
+   [
+    "tableau"
+   ],
+   [
+    "power bi",
+    "powerbi"
+   ]
+  ],
+  "pages": [
+   15
+  ],
+  "expected": "Tableau and Power BI"
+ },
+ {
+  "id": 14,
+  "type": "hard",
+  "question": "In the Computer Architecture lab, which two numbers are multiplied using Booth's algorithm?",
+  "keywords": [
+   [
+    "13"
+   ],
+   [
+    "-6",
+    "–6",
+    "−6"
+   ]
+  ],
+  "pages": [
+   28
+  ],
+  "expected": "13 and -6"
+ },
+ {
+  "id": 15,
+  "type": "hard",
+  "question": "In the cache design experiment, what are the cache size, main memory size and block size?",
+  "keywords": [
+   [
+    "8 ?kb"
+   ],
+   [
+    "64 ?kb"
+   ],
+   [
+    "64 words"
+   ]
+  ],
+  "pages": [
+   28
+  ],
+  "expected": "8 KB, 64 KB, 64 words"
+ },
+ {
+  "id": 16,
+  "type": "hard",
+  "question": "Which three attacks are implemented with a Python script in the Cybersecurity lab?",
+  "keywords": [
+   [
+    "ddos"
+   ],
+   [
+    "spoof"
+   ],
+   [
+    "dns"
+   ]
+  ],
+  "pages": [
+   31
+  ],
+  "expected": "DDoS, IP spoofing, DNS attack"
+ },
+ {
+  "id": 17,
+  "type": "hard",
+  "question": "Which Program Elective-II course belongs to the Computer Vision domain, and what is its code?",
+  "keywords": [
+   [
+    "image recognition"
+   ],
+   [
+    "2646pe15"
+   ]
+  ],
+  "pages": [
+   6,
+   52
+  ],
+  "expected": "Image Recognition Techniques, 2646PE15"
+ },
+ {
+  "id": 18,
+  "type": "hard",
+  "question": "What is the total number of teaching hours per week in Semester VI?",
+  "keywords": [
+   [
+    "26"
+   ]
+  ],
+  "pages": [
+   6
+  ],
+  "expected": "26"
+ },
+ {
+  "id": 19,
+  "type": "hard",
+  "question": "Which matching algorithm is listed under mechanism design and auctions?",
+  "keywords": [
+   [
+    "gale"
+   ]
+  ],
+  "pages": [
+   47
+  ],
+  "expected": "Gale-Shapley"
+ },
+ {
+  "id": 20,
+  "type": "hard",
+  "question": "Adding all four modules, how many hours is the Deep Learning course?",
+  "keywords": [
+   [
+    "39"
+   ]
+  ],
+  "pages": [
+   8
+  ],
+  "expected": "39"
+ },
+ {
+  "id": 21,
+  "type": "unanswerable",
+  "question": "What is the annual tuition fee for this B.Tech programme?",
+  "keywords": [],
+  "pages": [],
+  "expected": null
+ },
+ {
+  "id": 22,
+  "type": "unanswerable",
+  "question": "Who is the Head of the AI and Data Science department?",
+  "keywords": [],
+  "pages": [],
+  "expected": null
+ },
+ {
+  "id": 23,
+  "type": "unanswerable",
+  "question": "What minimum attendance percentage is required to sit for the End-Semester Examination?",
+  "keywords": [],
+  "pages": [],
+  "expected": null
+ },
+ {
+  "id": 24,
+  "type": "unanswerable",
+  "question": "What was the average placement salary for AI and Data Science graduates last year?",
+  "keywords": [],
+  "pages": [],
+  "expected": null
+ },
+ {
+  "id": 25,
+  "type": "unanswerable",
+  "question": "On what date does the Semester V End-Semester Examination begin?",
+  "keywords": [],
+  "pages": [],
+  "expected": null
+ }
+]
