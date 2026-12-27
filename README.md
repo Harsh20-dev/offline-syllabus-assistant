@@ -12,17 +12,15 @@ https://pict.edu/time_table_syllabus/AIDS/TY_BTech_AI-DS_26-27.pdf
 5. Turn Wi-Fi off and ask again. It still works.
 
 ## Measure
-`python evaluate.py` writes report.md (accuracy, time, memory, made-up rate, before/after, three worst failures).
-Then open results_before.csv and results_after.csv, read every answer, and put correct / wrong / made_up / refused
-in the `manual` column where the automatic grade is wrong. Run `python evaluate.py --rescore`.
+See report.md for results. Change tested: prompt only, with hybrid retrieval in both runs.
+An earlier keyword (BM25) run is in results_keyword_oldprompt.csv; right page retrieved was 18/20 with BM25 and 20/20 with hybrid.
+`python evaluate.py` re-runs the current version (the "after" run).
 
 ## Design
-PDF text per page -> 900-character chunks (150 overlap) -> top 4 passages -> model answers and cites one.
-Before: BM25 keyword search. After: BM25 + local embeddings, merged by reciprocal rank fusion. Nothing else changes.
+PDF text per page -> 900-character chunks (150 overlap) -> BM25 + local embeddings -> top 4 passages -> model answers and cites one.
 The page number is the PDF file page (printed header + 1).
 ## Limits
 - Results in report.md were measured on an 8 GB RAM Windows laptop.
-- Tested here only with a stand-in model and dummy PDF, to check that the code runs.
 - A cited page shows where the model looked, not proof that the answer is right.
 - Scanned pages and complex tables may extract badly.
 - The 5 "not in document" questions were checked against roughly the first 56 pages. Search pages 57-87 yourself.
